@@ -37,4 +37,4 @@ jobs:
         with:
           persist-credentials: false
       - name: ⤵️ Sync Latest Labels Definitions
-        uses: ivuorinen/actions/sync-labels@6530c4c1c04ab357323617c5789778d4d5a7e537 # v2026.11.26
+        uses: ivuorinen/actions/sync-labels@f4dfdfd539890e87ae798f36c9a075782eb1121d # v2026.11.28
