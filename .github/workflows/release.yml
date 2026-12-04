@@ -132,7 +132,7 @@ jobs:
       # cache: false — a release build must not restore anything a pull request could have
       # written to the Actions cache.
       - name: Setup mise
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           version: ${{ env.MISE_VERSION }}
           cache: false
@@ -283,7 +283,7 @@ jobs:
       # of the toolchain is not needed.
       - name: Setup mise
         if: steps.exists.outputs.found != 'true'
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           version: ${{ env.MISE_VERSION }}
           cache: false
