@@ -39,7 +39,7 @@ jobs:
             build-mode: none
     steps:
       - name: CodeQL Analysis
-        uses: ivuorinen/actions/codeql-analysis@b023933b30728eb454c13a40fbeb540c78333e36 # v2026.12.13
+        uses: ivuorinen/actions/codeql-analysis@52369057f19e3ab316f568973e8c8516b3429a1c # v2026.12.15
         with:
           language: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
