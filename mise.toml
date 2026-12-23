@@ -26,7 +26,7 @@ python = "3.15.3"
 rust = "1.100.1"
 # The generator CLI. Run it through `mise run generate`, never `tree-sitter generate`
 # directly: only the task applies scripts/post-generate.sh.
-tree-sitter = "0.27.2"
+tree-sitter = "0.27.3"
 # Runs the .pre-commit-config.yaml hooks (lint:editorconfig, format).
 prek = "0.6.1"
 
